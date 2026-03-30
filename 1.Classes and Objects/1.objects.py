@@ -49,7 +49,7 @@ print(MyClass.__name__)  # MyClass
 print(MyClass.__module__)  # __main__
 print(MyClass.__qualname__)  # MyClass
 print(MyClass.__doc__)  # None
-
+print(MyClass.__doc__)
 ## Creating an instance of MyClass
 my_instance = MyClass()
 print(type(my_instance))  # <class '__main__.MyClass'>
